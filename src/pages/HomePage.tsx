@@ -48,7 +48,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenQuote }) => {
     {
       icon: ShieldCheck,
       title: 'Certified Driving Instructor',
-      subtitle: 'Official ICBC Certified',
+      subtitle: 'One-on-One Instruction',
     },
     {
       icon: CarFront,

@@ -151,7 +151,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenQuote }) => {
                 The goal is to help learners understand the road, develop better habits, and feel more prepared for the next stage of their driving journey.
               </p>
               <p>
-                Whether assisting a novice driver taking the wheel for the very first time, preparing a learner for their upcoming ICBC road test, or guiding an experienced driver refreshing their skills, instruction remains centered on student safety and calm road awareness.
+                Whether assisting a novice driver taking the wheel for the very first time, preparing a learner for their upcoming road test, or guiding an experienced driver refreshing their skills, instruction remains centered on student safety and calm road awareness.
               </p>
             </div>
           </div>
