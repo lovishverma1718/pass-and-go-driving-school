@@ -2,7 +2,7 @@ import { FAQ, ServiceItem } from '../types';
 
 export const INSTRUCTOR = {
   name: 'Sukhdeep Dhillon',
-  title: 'Certified Driving Instructor',
+  title: 'Driving Instructor',
   phone: '778 512 1652',
   phoneRaw: '7785121652',
   phoneTel: 'tel:7785121652',
@@ -72,7 +72,7 @@ export const SERVICES_DATA: ServiceItem[] = [
       'Greater confidence before test day',
     ],
     image: '/images/road-test-assessment.webp',
-    alt: 'Certified driving instructor conducting a driving assessment',
+    alt: 'Driving instructor conducting a driving assessment',
     ctaText: 'Prepare for Your Test',
     href: '/contact?lesson=road-test-prep',
   },

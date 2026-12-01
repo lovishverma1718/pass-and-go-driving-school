@@ -16,7 +16,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenQuote }) => {
     if (metaDesc) {
       metaDesc.setAttribute(
         'content',
-        'Learn about Sukhdeep Dhillon, Certified Driving Instructor at Pass ’N’ Go Driving School in Surrey, BC. Dedicated, patient, professional driver education.'
+        'Learn about Sukhdeep Dhillon, driving instructor at Pass ’N’ Go Driving School in Surrey, BC. Dedicated, patient, professional driver education.'
       );
     }
   }, []);
@@ -61,7 +61,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenQuote }) => {
                 </div>
                 <div>
                   <div className="text-xs font-bold uppercase tracking-wider text-[#F7C600]">
-                    Official Designation
+                    Your Instructor
                   </div>
                   <div className="text-base font-bold text-white">
                     {INSTRUCTOR.name} — {INSTRUCTOR.title}
@@ -100,7 +100,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenQuote }) => {
                   <source srcSet="/images/instructor-vehicle.webp" type="image/webp" />
                   <img
                     src="/images/3.png"
-                    alt="Certified driving instructor standing beside a training vehicle"
+                    alt="Driving instructor standing beside a training vehicle"
                     className="w-full h-auto object-cover"
                     loading="eager"
                   />

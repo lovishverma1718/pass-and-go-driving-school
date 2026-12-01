@@ -456,7 +456,7 @@ export const ContactPage: React.FC = () => {
                 </div>
 
                 <p className="text-xs text-white/70 leading-relaxed mb-4">
-                  Certified Driving Instructor dedicated to calm, structured, and patient driving instruction across Surrey and the Lower Mainland.
+                  Driving instructor dedicated to calm, structured, and patient driving instruction across Surrey and the Lower Mainland.
                 </p>
 
                 <div className="pt-4 border-t border-white/10 flex items-center gap-2 text-xs text-[#F7C600] font-semibold">

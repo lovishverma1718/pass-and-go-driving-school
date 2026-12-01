@@ -86,7 +86,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onOpenQuote }) => {
               </h1>
 
               <p className="mt-6 text-lg sm:text-xl text-white/75 max-w-xl leading-relaxed">
-                Choose the lesson that matches your current skills and next driving goal. Every lesson is conducted one-on-one by Certified Instructor {INSTRUCTOR.name}.
+                Choose the lesson that matches your current skills and next driving goal. Every lesson is conducted one-on-one by instructor {INSTRUCTOR.name}.
               </p>
 
               {/* Glass chip pill */}
@@ -248,7 +248,7 @@ export const ServicesPage: React.FC<ServicesPageProps> = ({ onOpenQuote }) => {
                   <source srcSet="/images/road-test-assessment.webp" type="image/webp" />
                   <img
                     src="/images/2.png"
-                    alt="Certified driving instructor conducting a driving assessment"
+                    alt="Driving instructor conducting a driving assessment"
                     className="w-full h-auto object-cover object-center max-h-[560px]"
                     loading="lazy"
                   />

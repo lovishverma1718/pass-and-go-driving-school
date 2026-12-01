@@ -47,7 +47,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenQuote }) => {
   const trustItems = [
     {
       icon: ShieldCheck,
-      title: 'Certified Driving Instructor',
+      title: 'Dedicated Driving Instructor',
       subtitle: 'One-on-One Instruction',
     },
     {
@@ -374,7 +374,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenQuote }) => {
                   <source srcSet="/images/instructor-vehicle.webp" type="image/webp" />
                   <img
                     src="/images/3.png"
-                    alt="Certified driving instructor standing beside a training vehicle"
+                    alt="Driving instructor standing beside a training vehicle"
                     className="w-full h-auto object-cover object-center max-h-[580px]"
                     loading="lazy"
                   />
@@ -399,7 +399,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenQuote }) => {
               <SectionHeading
                 eyebrow="MEET YOUR INSTRUCTOR"
                 title="Learn with Sukhdeep Dhillon."
-                description="Certified Driving Instructor"
+                description={INSTRUCTOR.title}
                 className="mb-6"
               />
 

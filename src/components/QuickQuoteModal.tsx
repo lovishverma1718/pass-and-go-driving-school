@@ -74,7 +74,7 @@ export const QuickQuoteModal: React.FC<QuickQuoteModalProps> = ({
             Request Lesson Quote
           </h2>
           <p className="text-xs text-white/70 mt-1">
-            Connect directly with Certified Instructor {INSTRUCTOR.name}. Send via WhatsApp or Text Message (SMS).
+            Connect directly with instructor {INSTRUCTOR.name}. Send via WhatsApp or Text Message (SMS).
           </p>
         </div>
 
